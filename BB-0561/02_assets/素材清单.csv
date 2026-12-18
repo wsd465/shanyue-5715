@@ -1,0 +1,6 @@
+﻿项目,来源及制作方式,对应文件或对象,许可记录及署名
+产品、布景、机位与运动,本项目在 Blender 中建立网格、曲线、面光源、控制骨骼和刚体,01_project/SH010.blend 至 SH060.blend,按订单及双方约定使用。未采用外购模型、动作或插件
+屏面图案及字形,以程序绘制山水、船影和逐笔字形。原句为“一山入水，一月入舟”,02_assets 下 Shanyue.png、Landscape.png、Brush.json 和 DrawPage.py,本项目绘制，无外部插画、商标或字体文件
+配乐与动作音效,合成振荡波、衰减包络、滤波噪声，按动作时码混音,06_audio 下 Score.py 及三条 WAV,无第三方乐曲、录音或采样包
+核对图排字,Windows 本机安装的微软雅黑、Arial、Consolas，仅栅格化为预览图文字,08_preview 下 JPG 联系表和对照图,字体权利归原权利人。没有随包提供字体软件，重渲、剪辑和播放不需要这些字体
+生成及验证工具,Blender 4.5.3 LTS、Python、NumPy、Pillow、FFmpeg,源工程、脚本和媒体文件,未分发应用程序及第三方库。常规打开工程只需 Blender

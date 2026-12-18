@@ -1,0 +1,9 @@
+{
+  "format": "1920 x 1080 RGB 16-bit PNG",
+  "frames": 1440,
+  "original_bytes": 10427942417,
+  "optimized_bytes": 9958686521,
+  "bytes_saved": 469255896,
+  "filtered_bytes_verified": "All PNG chunks checked by CRC. Recompressed IDAT inflated and compared with original filtered bytes before replacement.",
+  "sha256_list": "PNGCheck.csv"
+}

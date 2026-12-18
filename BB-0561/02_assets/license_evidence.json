@@ -1,0 +1,38 @@
+{
+  "order": 5715,
+  "third_party_source_assets": [],
+  "font_files_distributed": false,
+  "review_typography": [
+    "Microsoft YaHei",
+    "Arial",
+    "Consolas"
+  ],
+  "font_use": "核验图静态排字，未嵌入或分发字体软件",
+  "source_records": [
+    {
+      "file": "02_assets/DrawPage.py",
+      "sha256": "0dbf4875962d8b36070577987d52302bdd57df0b62bcdea3d25d7c7d971c6435"
+    },
+    {
+      "file": "02_assets/Shanyue.png",
+      "sha256": "da6db8159f4641aa7a272a69e60683ac0a5e113ccb81defa9b677f30ffc52d49"
+    },
+    {
+      "file": "02_assets/Landscape.png",
+      "sha256": "d9fb97687d05556926ed7d7746c8feca46899073f0797830e662e54197a463ce"
+    },
+    {
+      "file": "02_assets/Brush.json",
+      "sha256": "6fcf3e49db2a63ed19d5673ed6d6f8069b683f6f35fb88440a32b9bb893229aa"
+    },
+    {
+      "file": "06_audio/Score.py",
+      "sha256": "e83dca359c174919ca20e035e2bafe2d24405ea193f8bdbfcaa2ecdb90fdb272"
+    },
+    {
+      "file": "06_audio/Mix.wav",
+      "sha256": "699c7fc2e1ceb2d5ae6300ede3e0a14bcb63056a7480ea72854fa31d04ddcc02"
+    }
+  ],
+  "note": "本项目记录中无须随附第三方模型、插画、纹理、采样或音乐许可证的外来素材。来源与工具见素材清单.csv。"
+}

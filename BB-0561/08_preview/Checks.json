@@ -1,0 +1,176 @@
+[
+  {
+    "shot": "SH010",
+    "objects": 51,
+    "materials": 9,
+    "bones": [
+      "Body",
+      "Prev",
+      "Next"
+    ],
+    "camera": "Camera",
+    "lights": 5,
+    "frames": 240,
+    "packed_images": 1,
+    "missing_paths": 0,
+    "cache": [
+      -35,
+      240
+    ],
+    "baked": true,
+    "table_z": [
+      -0.1210000067949295,
+      -0.12032432854175568
+    ],
+    "margin": 0.0504569336771965,
+    "orbit_degrees": 360.0,
+    "travel": 0.0,
+    "cap_gap": null,
+    "clearance": null
+  },
+  {
+    "shot": "SH020",
+    "objects": 50,
+    "materials": 9,
+    "bones": [
+      "Body",
+      "Prev",
+      "Next"
+    ],
+    "camera": "Camera",
+    "lights": 5,
+    "frames": 240,
+    "packed_images": 1,
+    "missing_paths": 0,
+    "cache": [
+      -35,
+      240
+    ],
+    "baked": true,
+    "table_z": [
+      -0.1210000067949295,
+      -0.12032432854175568
+    ],
+    "margin": null,
+    "orbit_degrees": null,
+    "travel": 0.0,
+    "cap_gap": null,
+    "clearance": null
+  },
+  {
+    "shot": "SH030",
+    "objects": 50,
+    "materials": 9,
+    "bones": [
+      "Body",
+      "Prev",
+      "Next"
+    ],
+    "camera": "Camera",
+    "lights": 5,
+    "frames": 240,
+    "packed_images": 1,
+    "missing_paths": 0,
+    "cache": [
+      -35,
+      240
+    ],
+    "baked": true,
+    "table_z": [
+      -0.1210000067949295,
+      -0.12032432854175568
+    ],
+    "margin": null,
+    "orbit_degrees": null,
+    "travel": 0.0,
+    "cap_gap": null,
+    "clearance": null
+  },
+  {
+    "shot": "SH040",
+    "objects": 51,
+    "materials": 9,
+    "bones": [
+      "Body",
+      "Prev",
+      "Next"
+    ],
+    "camera": "Camera",
+    "lights": 6,
+    "frames": 240,
+    "packed_images": 1,
+    "missing_paths": 0,
+    "cache": [
+      -35,
+      240
+    ],
+    "baked": true,
+    "table_z": [
+      -0.1210000067949295,
+      -0.12032432854175568
+    ],
+    "margin": null,
+    "orbit_degrees": null,
+    "travel": -0.008999999612569809,
+    "cap_gap": 0.0002499818801879883,
+    "clearance": null
+  },
+  {
+    "shot": "SH050",
+    "objects": 51,
+    "materials": 9,
+    "bones": [
+      "Body",
+      "Prev",
+      "Next"
+    ],
+    "camera": "Camera",
+    "lights": 6,
+    "frames": 240,
+    "packed_images": 1,
+    "missing_paths": 0,
+    "cache": [
+      -35,
+      240
+    ],
+    "baked": true,
+    "table_z": [
+      -0.1210000067949295,
+      -0.12032432854175568
+    ],
+    "margin": null,
+    "orbit_degrees": null,
+    "travel": 0.0,
+    "cap_gap": null,
+    "clearance": 0.010000006243586546
+  },
+  {
+    "shot": "SH060",
+    "objects": 50,
+    "materials": 9,
+    "bones": [
+      "Body",
+      "Prev",
+      "Next"
+    ],
+    "camera": "Camera",
+    "lights": 5,
+    "frames": 240,
+    "packed_images": 1,
+    "missing_paths": 0,
+    "cache": [
+      -35,
+      240
+    ],
+    "baked": true,
+    "table_z": [
+      -0.1210000067949295,
+      -0.12032432854175568
+    ],
+    "margin": null,
+    "orbit_degrees": null,
+    "travel": 0.0,
+    "cap_gap": null,
+    "clearance": 0.010000006243586546
+  }
+]

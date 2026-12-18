@@ -1,0 +1,7 @@
+﻿shot,内容,起秒（含）,止秒（不含）,总起帧,总止帧,fps,工程,本地起帧,本地止帧,图序目录,小样,联系表,核对帧,版本,画幅,第三方后期
+SH010,相机绕阅读器一周，扫光从左框移向屏幕，再从右框滑出。,0,10,1,240,24,01_project/SH010.blend,1,240,04_render/SH010/,08_preview/SH010_720p.mp4,08_preview/SH010_contact.jpg,1 / 120 / 240,Blender 4.5.3 LTS,1920×1080,无。FFmpeg 仅作格式编码和封装
+SH020,镜头沿黄铜侧键推向上角，掠过石墨边框、亮边和屏幕接缝。,10,20,241,480,24,01_project/SH020.blend,1,240,04_render/SH020/,08_preview/SH020_720p.mp4,08_preview/SH020_contact.jpg,1 / 120 / 240,Blender 4.5.3 LTS,1920×1080,无。FFmpeg 仅作格式编码和封装
+SH030,从《山月》两列短诗向下掠过山林，落在水面小舟上。,20,30,481,720,24,01_project/SH030.blend,1,240,04_render/SH030/,08_preview/SH030_720p.mp4,08_preview/SH030_contact.jpg,1 / 120 / 240,Blender 4.5.3 LTS,1920×1080,无。FFmpeg 仅作格式编码和封装
+SH040,沿接口和扬声器开孔移到翻页键，右键压下后回弹。,30,40,721,960,24,01_project/SH040.blend,1,240,04_render/SH040/,08_preview/SH040_720p.mp4,08_preview/SH040_contact.jpg,1 / 120 / 240,Blender 4.5.3 LTS,1920×1080,无。FFmpeg 仅作格式编码和封装
+SH050,机身抬升翻转，镜头反向绕行，展示侧边、背壳细砂和月轮刻纹。,40,50,961,1200,24,01_project/SH050.blend,1,240,04_render/SH050/,08_preview/SH050_720p.mp4,08_preview/SH050_contact.jpg,1 / 120 / 240,Blender 4.5.3 LTS,1920×1080,无。FFmpeg 仅作格式编码和封装
+SH060,机身从侧面转回正面，落回展台。相机在末两秒保持全景。,50,60,1201,1440,24,01_project/SH060.blend,1,240,04_render/SH060/,08_preview/SH060_720p.mp4,08_preview/SH060_contact.jpg,1 / 120 / 240,Blender 4.5.3 LTS,1920×1080,无。FFmpeg 仅作格式编码和封装

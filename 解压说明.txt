@@ -1,12 +1,15 @@
 山月 · BB-0561/2730 · #5715
 
-先看成片或修改 3D 工程
-只需解压 BB-0561_00_Core.zip。打开 BB-0561/07_output 中的成片或 01_project 中的镜头。05_edit/Shanyue_Scenes.blend 链接六个镜头，可以离线打开。图序版时间线需要齐备的渲染图。
+快速审片
+在 v1.0 发布页下载 Shanyue_60s_720p.mp4 或 Shanyue_60s_1080p24.mp4，可直接播放。Shanyue_Contact.jpg 展示六个镜头的首、中、尾帧。
+https://github.com/wsd465/shanyue-5715/releases/tag/v1.0
 
-恢复完整交付
-1. 将本目录中 13 份独立 ZIP 下载齐全。前缀相同的两个镜头卷分别包含第 1–120、121–240 帧。
-2. 对照 Volumes.sha256 核对压缩包。依次解压到同一父目录，合并同名 BB-0561 文件夹。不要给每个 ZIP 自动再套一层目录。
-3. 完整项目共 1,514 个文件，约 10.11 GB。根目录含 SHA256SUMS.txt，列出除校验清单本身外全部文件的 SHA-256。
-4. 打开交付说明.md 和验收记录.md。用 Blender 4.5.3 LTS 打开 05_edit/Shanyue_PNG.blend，可检查 1,440 张原图与声音。
+恢复完整工程
+1. 下载并解压 v1.0 源码包，保留 restore.py、parts.json、Volumes.sha256 和 BB-0561 目录的相对位置。源码包提供恢复工具和部分工程资料，完整图序通过分片下载。
+2. 准备 Python 3.11 或更高版本，在解压后的 restore.py 所在目录打开终端。请预留至少 23 GB 可用空间，首次使用空的输出目录。
+3. 运行 python restore.py ./restored 。程序自动下载 127 个分片、重组 1 个核心 ZIP 和 12 个图序 ZIP，逐卷校验并解压。中断后在原目录重新执行同一命令，可复用通过校验的分片和分卷。
+4. 如果已将全部 .zip.001 等分片保存在同一目录，可运行 python restore.py ./restored --parts-dir ./parts 。请按实际情况替换 ./parts，保留原文件名。
+5. 看到 RESTORED AND VERIFIED BB-0561 后，打开 restored/BB-0561。完整工程共 1,514 个文件，含 SHA256SUMS.txt。逐项检查结果见该目录中的验收记录.md。
 
-本版已从全部压缩包另行解压并逐文件核对，恢复后重新打开了六份镜头和两份剪辑工程。
+编辑与播放
+用 Blender 4.5.3 LTS 打开 01_project 下的镜头，或打开 05_edit/Shanyue_Scenes.blend 查看场景剪辑。05_edit/Shanyue_PNG.blend 使用 1,440 张渲染图和分轨声音。正式母版位于 07_output。

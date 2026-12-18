@@ -1,0 +1,188 @@
+{
+  "project": "山月 / SHANYUE",
+  "version": "1.0",
+  "order": 5715,
+  "series": "BB-0561/2730",
+  "category": "商业广告 · 墨水屏阅读器",
+  "software": "Blender 4.5.3 LTS",
+  "render": {
+    "engine": "Cycles",
+    "device": "OptiX",
+    "samples": 20,
+    "adaptive": true,
+    "view": "AgX / Medium High Contrast",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "fps": 24,
+    "frames": 1440,
+    "seconds": 60,
+    "format": "16-bit RGB PNG",
+    "output": "07_output/Shanyue_60s_1080p24.mp4",
+    "codec": "H.264 + AAC",
+    "audio_hz": 48000,
+    "external_postproduction": false,
+    "encoding": "FFmpeg",
+    "audio": [
+      "06_audio/Score.wav",
+      "06_audio/Foley.wav",
+      "06_audio/Mix.wav"
+    ]
+  },
+  "edit": [
+    "05_edit/Shanyue_Scenes.blend",
+    "05_edit/Shanyue_PNG.blend"
+  ],
+  "shots": [
+    {
+      "shot": "SH010",
+      "source": "01_project/SH010.blend",
+      "local_frames": [
+        1,
+        240
+      ],
+      "global_frames": [
+        1,
+        240
+      ],
+      "png": "04_render/SH010/%04d.png",
+      "review": "08_preview/SH010_720p.mp4",
+      "checks": "08_preview/SH010_contact.jpg",
+      "cache": "embedded [-35,240]",
+      "rig": [
+        "Body",
+        "Prev",
+        "Next"
+      ]
+    },
+    {
+      "shot": "SH020",
+      "source": "01_project/SH020.blend",
+      "local_frames": [
+        1,
+        240
+      ],
+      "global_frames": [
+        241,
+        480
+      ],
+      "png": "04_render/SH020/%04d.png",
+      "review": "08_preview/SH020_720p.mp4",
+      "checks": "08_preview/SH020_contact.jpg",
+      "cache": "embedded [-35,240]",
+      "rig": [
+        "Body",
+        "Prev",
+        "Next"
+      ]
+    },
+    {
+      "shot": "SH030",
+      "source": "01_project/SH030.blend",
+      "local_frames": [
+        1,
+        240
+      ],
+      "global_frames": [
+        481,
+        720
+      ],
+      "png": "04_render/SH030/%04d.png",
+      "review": "08_preview/SH030_720p.mp4",
+      "checks": "08_preview/SH030_contact.jpg",
+      "cache": "embedded [-35,240]",
+      "rig": [
+        "Body",
+        "Prev",
+        "Next"
+      ]
+    },
+    {
+      "shot": "SH040",
+      "source": "01_project/SH040.blend",
+      "local_frames": [
+        1,
+        240
+      ],
+      "global_frames": [
+        721,
+        960
+      ],
+      "png": "04_render/SH040/%04d.png",
+      "review": "08_preview/SH040_720p.mp4",
+      "checks": "08_preview/SH040_contact.jpg",
+      "cache": "embedded [-35,240]",
+      "rig": [
+        "Body",
+        "Prev",
+        "Next"
+      ]
+    },
+    {
+      "shot": "SH050",
+      "source": "01_project/SH050.blend",
+      "local_frames": [
+        1,
+        240
+      ],
+      "global_frames": [
+        961,
+        1200
+      ],
+      "png": "04_render/SH050/%04d.png",
+      "review": "08_preview/SH050_720p.mp4",
+      "checks": "08_preview/SH050_contact.jpg",
+      "cache": "embedded [-35,240]",
+      "rig": [
+        "Body",
+        "Prev",
+        "Next"
+      ]
+    },
+    {
+      "shot": "SH060",
+      "source": "01_project/SH060.blend",
+      "local_frames": [
+        1,
+        240
+      ],
+      "global_frames": [
+        1201,
+        1440
+      ],
+      "png": "04_render/SH060/%04d.png",
+      "review": "08_preview/SH060_720p.mp4",
+      "checks": "08_preview/SH060_contact.jpg",
+      "cache": "embedded [-35,240]",
+      "rig": [
+        "Body",
+        "Prev",
+        "Next"
+      ]
+    }
+  ],
+  "dependencies": {
+    "image": "02_assets/Shanyue.png (also packed)",
+    "fonts": [],
+    "addons": [],
+    "missing": 0,
+    "cache": "03_cache/cache_index.csv"
+  },
+  "approval": "以客户审看后的平台答复为准",
+  "rights": {
+    "status": "已确认约定用途授权",
+    "attachment": "02_assets/权属与授权附件.md",
+    "creative": "02_assets/创作与权属说明.md",
+    "inventory": "02_assets/素材清单.csv",
+    "evidence": "02_assets/license_evidence.json"
+  },
+  "billing": {
+    "seconds": 60,
+    "CNY_per_second": 25,
+    "total_CNY": 1500,
+    "bid_USD": 208
+  },
+  "hashes": "SHA256SUMS.txt",
+  "verification": "验收记录.md"
+}

@@ -1,0 +1,130 @@
+[
+  {
+    "file": "Shanyue_Scenes.blend",
+    "frames": 1440,
+    "tracks": [
+      [
+        "SH010 | Orbit",
+        "SCENE",
+        1,
+        1,
+        240
+      ],
+      [
+        "SH020 | Rim",
+        "SCENE",
+        1,
+        241,
+        480
+      ],
+      [
+        "SH030 | E-paper",
+        "SCENE",
+        1,
+        481,
+        720
+      ],
+      [
+        "SH040 | Page key",
+        "SCENE",
+        1,
+        721,
+        960
+      ],
+      [
+        "SH050 | Reverse",
+        "SCENE",
+        1,
+        961,
+        1200
+      ],
+      [
+        "SH060 | Return",
+        "SCENE",
+        1,
+        1201,
+        1440
+      ],
+      [
+        "Score",
+        "SOUND",
+        2,
+        1,
+        1440
+      ],
+      [
+        "Foley",
+        "SOUND",
+        3,
+        1,
+        1440
+      ]
+    ],
+    "verified_paths": 8,
+    "missing_files": 0
+  },
+  {
+    "file": "Shanyue_PNG.blend",
+    "frames": 1440,
+    "tracks": [
+      [
+        "SH010 | Orbit",
+        "IMAGE",
+        1,
+        1,
+        240
+      ],
+      [
+        "SH020 | Rim",
+        "IMAGE",
+        1,
+        241,
+        480
+      ],
+      [
+        "SH030 | E-paper",
+        "IMAGE",
+        1,
+        481,
+        720
+      ],
+      [
+        "SH040 | Page key",
+        "IMAGE",
+        1,
+        721,
+        960
+      ],
+      [
+        "SH050 | Reverse",
+        "IMAGE",
+        1,
+        961,
+        1200
+      ],
+      [
+        "SH060 | Return",
+        "IMAGE",
+        1,
+        1201,
+        1440
+      ],
+      [
+        "Score",
+        "SOUND",
+        2,
+        1,
+        1440
+      ],
+      [
+        "Foley",
+        "SOUND",
+        3,
+        1,
+        1440
+      ]
+    ],
+    "verified_paths": 1442,
+    "missing_files": 0
+  }
+]

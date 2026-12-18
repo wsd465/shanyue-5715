@@ -1,4 +1,16 @@
-# Blender 动画工程候选清单
+# 山月 · 墨水屏阅读器
+
+[60 秒审片](https://github.com/wsd465/shanyue-5715/releases/download/v1.0/Shanyue_60s_720p.mp4) · [1080p 母版](https://github.com/wsd465/shanyue-5715/releases/download/v1.0/Shanyue_60s_1080p24.mp4) · [六镜联系表](https://github.com/wsd465/shanyue-5715/releases/download/v1.0/Shanyue_Contact.jpg) · [完整发布页](https://github.com/wsd465/shanyue-5715/releases/tag/v1.0)
+
+## 恢复可编辑工程
+
+下载 [v1.0 源码包](https://github.com/wsd465/shanyue-5715/archive/refs/tags/v1.0.zip) 并解压。准备 Python 3.11 或更高版本，预留至少 23 GB 空间，在 restore.py 所在目录运行以下命令。
+
+~~~text
+python restore.py ./restored
+~~~
+
+程序自动下载 127 个分片、合并 13 个 ZIP 并校验 1,514 个文件。中断后可以重复运行同一命令。完成后进入 restored/BB-0561，使用 Blender 4.5.3 LTS 打开工程。离线恢复步骤见[解压说明](解压说明.txt)。
 
 ## BB-0561/2730 · 《山月》墨水屏阅读器
 
@@ -13,7 +25,7 @@
 | 渲染 | Cycles，最高 20 采样，自适应采样，AgX，RGB 16 位 PNG |
 | 绑定与仿真 | 机身、左右翻页键骨骼。每镜独立动画相机与内嵌刚体缓存 |
 | 声音 | 48 kHz 立体声，配乐、音效和混音分别提供 WAV |
-| 交付方式 | 1 个核心 ZIP 和 12 个图序 ZIP，全部解压至同一父目录 |
+| 交付方式 | 127 个分片，由 restore.py 自动重组为 13 卷并解压 |
 
 ## 镜头索引
 
@@ -28,7 +40,7 @@
 
 ## 审看片与工程入口
 
-解压核心包后，在 BB-0561 中打开以下文件。
+按[恢复说明](解压说明.txt)完成校验后，在 restored/BB-0561 中打开以下文件。
 
 - 正式成片 `07_output/Shanyue_60s_1080p24.mp4`
 - 轻量审片 `08_preview/Shanyue_60s_720p.mp4`
@@ -36,9 +48,4 @@
 - 场景剪辑 `05_edit/Shanyue_Scenes.blend`
 - 权利附件 `02_assets/权属与授权附件.md`
 
-使用 `05_edit/Shanyue_PNG.blend` 前，请将全部图序 ZIP 一并解压。逐项检查记录见项目根目录的 `验收记录.md`。
-
-
-[交付说明](https://github.com/wsd465/shanyue-5715/releases/tag/v1.0)
-
-下载完整 ZIP 后按 解压说明.txt 恢复。
+图序剪辑依赖全部 1,440 张渲染图。详见[验收记录](BB-0561/验收记录.md)和[交付说明](BB-0561/交付说明.md)。
