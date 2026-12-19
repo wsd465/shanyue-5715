@@ -35,7 +35,7 @@ def read_part(name, size, local):
         return source.read(size + 1)
 
 
-def fetch(part, local):
+def fetch_file(part, local):
     name = part["name"]
     for attempt in range(4):
         try:
@@ -50,7 +50,24 @@ def fetch(part, local):
             time.sleep(5 * (attempt + 1))
 
 
-def assemble(volume, folder, local):
+def fetch(part, local, segments):
+    name = part["name"]
+    if name not in segments or (local and (local / name).is_file()):
+        return fetch_file(part, local)
+    pieces = segments[name]
+    if not 1 <= len(pieces) <= 5 or sum(x["bytes"] for x in pieces) != part["bytes"]:
+        raise ValueError(f"Invalid segment count or length: {name}")
+    data = bytearray()
+    for i, piece in enumerate(pieces, 1):
+        if piece["name"] != f"{name}.s{i:02d}" or not 0 < piece["bytes"] <= 16 * 1024**2:
+            raise ValueError(f"Invalid segment: {name}")
+        data.extend(fetch_file(piece, local))
+    if hashlib.sha256(data).hexdigest() != part["sha256"]:
+        raise ValueError(f"Reassembled part checksum mismatch: {name}")
+    return data
+
+
+def assemble(volume, folder, local, segments):
     archive = folder / volume["name"]
     if archive.exists():
         if digest(archive) != volume["sha256"]:
@@ -66,7 +83,7 @@ def assemble(volume, folder, local):
                 continue
             output.seek(start)
             output.truncate()
-            output.write(fetch(part, local))
+            output.write(fetch(part, local, segments))
             output.flush()
             print("SHA256 OK", part["name"], flush=True)
         output.truncate()
@@ -106,6 +123,7 @@ def main():
     folder = args.output.resolve()
     folder.mkdir(parents=True, exist_ok=True)
     volumes = json.loads((HERE / "parts.json").read_text("utf8"))
+    segments = json.loads((HERE / "segments.json").read_text("utf8"))
     checks = dict(line.split("  ", 1)[::-1] for line in
                   (HERE / "Volumes.sha256").read_text("utf8").splitlines())
     if len(volumes) != 13 or len(checks) != 13:
@@ -119,7 +137,7 @@ def main():
         for i, part in enumerate(volume["parts"], 1):
             if part["name"] != f"{name}.{i:03d}" or not 0 < part["bytes"] <= 80 * 1024**2:
                 raise ValueError(f"Invalid part index: {name}")
-        archive = assemble(volume, folder, args.parts_dir)
+        archive = assemble(volume, folder, args.parts_dir, segments)
         print("ZIP SHA256 OK", name, flush=True)
         extract(archive, folder)
     project = folder / "BB-0561"
